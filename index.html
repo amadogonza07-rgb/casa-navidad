@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La casa de Santa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="portada">
+  <h1>¡Feliz Navidad!</h1>
+  <p>Santa y Mamá Noel te esperan</p>
+  <svg viewBox="0 0 400 320" class="casa" aria-label="Casa de Santa">
+    <ellipse cx="200" cy="300" rx="210" ry="28" fill="#eef6ff"/>
+    <rect x="265" y="55" width="34" height="80" fill="#8d3b2f"/>
+    <circle class="humo" cx="282" cy="40" r="10"/><circle class="humo h2" cx="282" cy="40" r="13"/>
+    <rect x="80" y="140" width="240" height="160" fill="#b5483a"/>
+    <path d="M55 150 L200 45 L345 150Z" fill="#5a2a33"/>
+    <path d="M55 150 L200 45 L345 150 L325 150 L200 65 L75 150Z" fill="#fff"/>
+    <g fill="#ffd873" stroke="#fff" stroke-width="6">
+      <rect x="100" y="185" width="50" height="50"/><rect x="250" y="185" width="50" height="50"/>
+    </g>
+    <rect x="173" y="205" width="54" height="95" rx="26" fill="#2f6b45"/>
+    <circle cx="200" cy="235" r="14" fill="none" stroke="#7ccf6b" stroke-width="7"/>
+    <circle cx="215" cy="265" r="4" fill="#ffd873"/>
+  </svg>
+  <button id="entrar" class="grande">🚪 Tocar la puerta y entrar</button>
+</section>
+
+<main id="interior">
+  <header>
+    <strong id="titulo">La casa de Santa</strong>
+    <button id="sonido">🔊 Música</button>
+  </header>
+
+  <svg id="escena" viewBox="0 0 1200 800"></svg>
+
+  <div id="panel">
+    <p id="texto"></p>
+    <div id="acciones"></div>
+  </div>
+
+  <nav>
+    <button data-v="sala">🏠 Sala</button>
+    <button data-v="santa">🎅 Santa</button>
+    <button data-v="chimenea">🔥 Chimenea</button>
+    <button data-v="arbol">🎄 Árbol</button>
+    <button data-v="regalos">🎁 Regalos</button>
+  </nav>
+</main>
+
+<dialog id="tarjeta">
+  <div class="icono" id="t-icono"></div>
+  <h2 id="t-titulo"></h2>
+  <p id="t-texto"></p>
+  <form method="dialog"><button class="grande">Cerrar ❤️</button></form>
+</dialog>
+
+<div id="efectos"></div>
+<script src="escena.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

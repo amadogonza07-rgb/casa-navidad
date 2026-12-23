@@ -1,0 +1,11 @@
+LA CASA DE SANTA
+
+COMO ABRIRLA
+1. Descomprime el .zip (clic derecho > Extraer todo).
+2. En Visual Studio Code: Archivo > Abrir carpeta > "casa-navidad".
+3. Instala la extension "Live Server" si no la tienes.
+4. Clic derecho en index.html > Open with Live Server.
+5. Toca la puerta (ahi empieza la musica).
+
+COMO CAMBIAR LOS MENSAJES
+- Abre script.js y busca "const REGALOS".
